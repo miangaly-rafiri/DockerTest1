@@ -10,18 +10,13 @@ app.use(express.json());
 app.use(express.static(path.join(__dirname, '../front')));
 
 const messages = [
-    "Docker simplifie le déploiement d'applications ! 🚀",
-    "Les conteneurs sont légers et portables ! 📦",
-    "Docker Compose orchestre vos services ! 🎼",
-    "Build once, run anywhere avec Docker ! 🌍",
-    "Les images Docker sont comme des recettes de cuisine ! 👨‍🍳",
-    "Docker isole vos applications de manière sécurisée ! 🔒"
+    "Docker simplifie le déploiement d'applications ! ",
 ];
 
 
 app.get('/', (req, res) => {
     res.json({
-        message: "🐳 API Backend Docker - Serveur opérationnel",
+        message: "API Backend Docker - Serveur opérationnel",
         version: "1.0.0",
         endpoints: [
             "GET /api/time - Obtenir l'heure du serveur",
