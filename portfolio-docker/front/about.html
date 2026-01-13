@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>À propos - Portfolio Docker</title>
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <h2 class="logo">🐳</h2>
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="about.html" class="active">À propos</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="about-hero">
+            <h1>À propos de ce Projet</h1>
+            <p class="subtitle">Une application web complète conteneurisée avec Docker</p>
+        </section>
+
+        <section class="about-content">
+            <div class="about-card">
+                <h2>🎯 Objectif du Projet</h2>
+                <p>Créer une application web moderne avec frontend et backend, entièrement conteneurisée avec Docker et Docker Compose.</p>
+            </div>
+
+            <div class="about-card">
+                <h2>🏗️ Architecture</h2>
+                <ul class="architecture-list">
+                    <li><strong>Frontend :</strong> HTML, CSS, JavaScript servis par Nginx</li>
+                    <li><strong>Backend :</strong> API REST en Node.js/Express</li>
+                    <li><strong>Conteneurisation :</strong> Docker multi-conteneurs</li>
+                    <li><strong>Orchestration :</strong> Docker Compose</li>
+                </ul>
+            </div>
+
+            <div class="about-card">
+                <h2>📚 Qu'est-ce que Docker ?</h2>
+                <div class="docker-info">
+                    <p><strong>Définition officielle :</strong></p>
+                    <blockquote>
+                        Docker est une plateforme permettant de développer, déployer et exécuter des applications dans des conteneurs isolés.
+                    </blockquote>
+                    
+                    <p><strong>En termes simples :</strong></p>
+                    <p class="analogy">
+                        🎒 Docker, c'est comme un sac à dos de voyage parfaitement organisé : 
+                        tout ce dont tu as besoin est dedans (vêtements, trousse de toilette, chargeurs), 
+                        et tu peux l'emmener n'importe où sans rien oublier !
+                    </p>
+                </div>
+            </div>
+
+            <div class="about-card">
+                <h2>✨ Avantages de Docker</h2>
+                <div class="benefits-grid">
+                    <div class="benefit">
+                        <span class="benefit-icon">⚡</span>
+                        <h3>Rapidité</h3>
+                        <p>Démarrage instantané des applications</p>
+                    </div>
+                    <div class="benefit">
+                        <span class="benefit-icon">🔄</span>
+                        <h3>Reproductibilité</h3>
+                        <p>Même environnement partout</p>
+                    </div>
+                    <div class="benefit">
+                        <span class="benefit-icon">📦</span>
+                        <h3>Isolation</h3>
+                        <p>Pas de conflits entre applications</p>
+                    </div>
+                    <div class="benefit">
+                        <span class="benefit-icon">🌍</span>
+                        <h3>Portabilité</h3>
+                        <p>Du dev à la production sans souci</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-card stats-info">
+                <h2>📊 Informations du Serveur</h2>
+                <button id="btnServerInfo" class="btn">Obtenir les infos serveur</button>
+                <div id="serverInfo" class="result-box"></div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <h2>Prêt à découvrir l'application ?</h2>
+            <a href="index.html" class="btn btn-large">Retour à l'accueil →</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Portfolio Docker - Projet de conteneurisation</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
